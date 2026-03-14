@@ -1,7 +1,4 @@
-Great idea 👍 A good **README** makes your project look professional on GitHub and helps recruiters understand it quickly.
-Below is a **clean, production-style README** you can paste directly.
 
----
 
 # Vehicle Management System API
 
@@ -261,9 +258,7 @@ Aditya
 
 Backend Developer | Python | FastAPI | Systems Design
 
----
 
-If you want, I can also give you a **much stronger README recruiters like** that includes:
 
 * API architecture diagram
 * System design explanation
