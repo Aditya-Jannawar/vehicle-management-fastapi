@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+.env
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Alembic compiled files
+*.log
+
+# pytest
+.pytest_cache/
+
+# SQLite (if ever used)
+*.sqlite3
+
+# Docker
+*.pid
+
+# Misc
+*.swp

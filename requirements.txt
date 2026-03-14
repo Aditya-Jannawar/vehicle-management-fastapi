@@ -1,0 +1,25 @@
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Migrations
+alembic
+
+# Validation
+pydantic
+
+# Environment variables
+python-dotenv
+
+# Security (later phase but install now)
+python-jose[cryptography]
+passlib[bcrypt==3.2.2]
+
+# Testing (later phase but install now)
+pytest
+httpx
+loguru
+email-validator
